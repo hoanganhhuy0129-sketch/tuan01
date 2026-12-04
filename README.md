@@ -22,7 +22,7 @@ CodesLesson1/
 
 ## Hướng dẫn biên dịch và chạy
 
-1. Mở **Terminal** tại thư mục gốc `CodesLesson1`.
+1. Mở **Terminal** tại thư mục gốc `tuan01(Lession01)`.
 2. Chạy lệnh sau để biên dịch toàn bộ file và thực thi chương trình:
 
 ```bash
